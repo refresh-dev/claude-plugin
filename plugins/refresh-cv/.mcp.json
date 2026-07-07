@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "refresh_cv": {
+      "type": "http",
+      "url": "https://mcp.refresh.cv/mcp"
+    }
+  }
+}

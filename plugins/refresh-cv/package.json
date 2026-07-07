@@ -1,0 +1,40 @@
+{
+  "name": "refresh-cv",
+  "version": "0.1.7",
+  "description": "Install refresh.cv MCP connections for supported agent clients.",
+  "type": "module",
+  "bin": {
+    "refresh-cv": "bin/refresh-cv.js"
+  },
+  "files": [
+    ".claude-plugin",
+    ".mcp.json",
+    "bin",
+    "README.md",
+    "skills"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://refresh.cv",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/refresh-dev/refresh-mcp-server.git",
+    "directory": "packages/refresh-cv"
+  },
+  "bugs": {
+    "url": "https://github.com/refresh-dev/refresh-mcp-server/issues"
+  },
+  "keywords": [
+    "refresh.cv",
+    "mcp",
+    "claude-code",
+    "codex",
+    "work-history",
+    "resume"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}

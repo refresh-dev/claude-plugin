@@ -1,0 +1,33 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "refresh-cv",
+  "description": "Official refresh.cv Claude Code plugins for agent Work History, resumes, jobs, and MCP integrations.",
+  "version": "0.1.7",
+  "owner": {
+    "name": "refresh.cv"
+  },
+  "plugins": [
+    {
+      "name": "refresh-cv",
+      "displayName": "refresh.cv",
+      "source": "./plugins/refresh-cv",
+      "description": "Connect Claude Code to refresh.cv MCP for Work History, resumes, and jobs.",
+      "version": "0.1.7",
+      "author": {
+        "name": "refresh.cv"
+      },
+      "homepage": "https://refresh.cv",
+      "repository": "https://github.com/refresh-dev/claude-plugin",
+      "keywords": [
+        "refresh.cv",
+        "mcp",
+        "work-history",
+        "resume",
+        "jobs",
+        "claude-code"
+      ],
+      "category": "productivity",
+      "tags": ["mcp", "career", "resume", "work-history"]
+    }
+  ]
+}

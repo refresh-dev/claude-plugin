@@ -1,0 +1,21 @@
+{
+  "name": "refresh-cv",
+  "displayName": "refresh.cv",
+  "version": "0.1.7",
+  "description": "Connect Claude Code to refresh.cv MCP for Work History, resumes, and jobs.",
+  "author": {
+    "name": "refresh.cv"
+  },
+  "homepage": "https://refresh.cv",
+  "repository": "https://github.com/refresh-dev/refresh-mcp-server",
+  "keywords": [
+    "refresh.cv",
+    "mcp",
+    "work-history",
+    "resume",
+    "jobs",
+    "claude-code"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
